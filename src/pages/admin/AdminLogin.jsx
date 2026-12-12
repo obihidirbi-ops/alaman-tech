@@ -55,7 +55,7 @@ export default function AdminLogin() {
                 required
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
-                placeholder="admin"
+                placeholder=""
                 className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 ps-10 text-sm focus:outline-none focus:border-[#E31E24]"
               />
               <User className="w-4 h-4 text-slate-400 absolute start-3 top-3.5" />
@@ -75,12 +75,6 @@ export default function AdminLogin() {
               />
               <KeyRound className="w-4 h-4 text-slate-400 absolute start-3 top-3.5" />
             </div>
-          </div>
-
-          <div className="p-3 bg-slate-50 border border-slate-200 rounded-xl text-[11px] text-slate-600 space-y-1">
-            <div><strong>بيانات التجربة التوضيحية:</strong></div>
-            <div>اسم المستخدم: <code className="bg-slate-200 px-1 py-0.5 rounded text-slate-900 font-mono">admin</code></div>
-            <div>كلمة المرور: <code className="bg-slate-200 px-1 py-0.5 rounded text-slate-900 font-mono">admin123</code></div>
           </div>
 
           <button

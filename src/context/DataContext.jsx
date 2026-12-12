@@ -1121,7 +1121,7 @@ export const DataProvider = ({ children }) => {
 
   // Admin Auth Handlers
   const adminLogin = (username, password) => {
-    if (username === 'admin' && password === 'admin123') {
+    if ((username || '').trim() === 'alaman' && password === 'Alaman@26') {
       localStorage.setItem('alaman_admin_session', 'active_token_' + Date.now());
       setIsAdminAuthenticated(true);
       return { success: true };
